@@ -1,0 +1,40 @@
+import { ProductCategory } from '@/types'
+
+export const demoCategories: ProductCategory[] = [
+  { id: 'cat-1', name: 'Laptop', slug: 'laptop', icon: 'Laptop', productCount: 24, description: 'Business, gaming, and student laptops' },
+  { id: 'cat-2', name: 'Desktop', slug: 'desktop', icon: 'Monitor', productCount: 18, description: 'Pre-built and custom desktops' },
+  { id: 'cat-3', name: 'Printer', slug: 'printer', icon: 'Printer', productCount: 12, description: 'Inkjet, laser, and all-in-one printers' },
+  { id: 'cat-4', name: 'HDD', slug: 'hdd', icon: 'HardDrive', productCount: 15, description: 'Internal and external hard drives' },
+  { id: 'cat-5', name: 'SSD', slug: 'ssd', icon: 'HardDrive', productCount: 20, description: 'SATA, NVMe, and portable SSDs' },
+  { id: 'cat-6', name: 'RAM', slug: 'ram', icon: 'MemoryStick', productCount: 16, description: 'DDR4 and DDR5 memory modules' },
+  { id: 'cat-7', name: 'PSU / Power Supply', slug: 'psu', icon: 'Zap', productCount: 10, description: 'ATX and modular power supplies' },
+  { id: 'cat-8', name: 'Keyboard', slug: 'keyboard', icon: 'Keyboard', productCount: 14, description: 'Mechanical and membrane keyboards' },
+  { id: 'cat-9', name: 'Mouse', slug: 'mouse', icon: 'Mouse', productCount: 12, description: 'Wired and wireless mice' },
+  { id: 'cat-10', name: 'Monitor', slug: 'monitor', icon: 'MonitorSmartphone', productCount: 16, description: 'LED, IPS, and gaming monitors' },
+  { id: 'cat-11', name: 'UPS', slug: 'ups', icon: 'BatteryCharging', productCount: 8, description: 'Uninterruptible power supply' },
+  { id: 'cat-12', name: 'Motherboard', slug: 'motherboard', icon: 'Cpu', productCount: 14, description: 'Intel and AMD motherboards' },
+  { id: 'cat-13', name: 'CPU', slug: 'cpu', icon: 'Cpu', productCount: 12, description: 'Intel Core and AMD Ryzen processors' },
+  { id: 'cat-14', name: 'GPU', slug: 'gpu', icon: 'Gpu', productCount: 10, description: 'NVIDIA and AMD graphics cards' },
+  { id: 'cat-15', name: 'Networking Switch', slug: 'networking-switch', icon: 'Network', productCount: 8, description: 'Managed and unmanaged switches' },
+  { id: 'cat-16', name: 'NVR', slug: 'nvr', icon: 'Video', productCount: 6, description: 'Network video recorders' },
+  { id: 'cat-17', name: 'DVR', slug: 'dvr', icon: 'Video', productCount: 5, description: 'Digital video recorders' },
+  { id: 'cat-18', name: 'IP Camera', slug: 'ip-camera', icon: 'Camera', productCount: 12, description: 'Indoor and outdoor IP cameras' },
+  { id: 'cat-19', name: 'Headphone', slug: 'headphone', icon: 'Headphones', productCount: 10, description: 'Wired and wireless headphones' },
+  { id: 'cat-20', name: 'Cooling Fan', slug: 'cooling-fan', icon: 'Fan', productCount: 8, description: 'Case fans and CPU coolers' },
+  { id: 'cat-21', name: 'Speaker', slug: 'speaker', icon: 'Speaker', productCount: 7, description: 'Desktop and portable speakers' },
+  { id: 'cat-22', name: 'Casing', slug: 'casing', icon: 'Box', productCount: 12, description: 'ATX, mATX, and mini-ITX cases' },
+  { id: 'cat-23', name: 'CPU Cooler', slug: 'cpu-cooler', icon: 'Fan', productCount: 8, description: 'Air and tower coolers' },
+  { id: 'cat-24', name: 'Liquid Cooler', slug: 'liquid-cooler', icon: 'Droplets', productCount: 6, description: 'AIO liquid cooling systems' },
+  { id: 'cat-25', name: 'All IT Products', slug: 'all', icon: 'LayoutGrid', productCount: 250, description: 'Browse all IT products' },
+]
+
+export const categoryBrands: Record<string, string[]> = {
+  laptop: ['Dell', 'HP', 'Lenovo', 'ASUS', 'Acer', 'Apple', 'MSI'],
+  desktop: ['Dell', 'HP', 'Lenovo', 'Custom Build'],
+  printer: ['HP', 'Canon', 'Epson', 'Brother'],
+  ssd: ['Samsung', 'Western Digital', 'Kingston', 'Crucial', 'Transcend'],
+  ram: ['Corsair', 'G.Skill', 'Kingston', 'TeamGroup', 'Crucial'],
+  gpu: ['NVIDIA', 'AMD', 'ASUS', 'MSI', 'Gigabyte', 'EVGA'],
+  monitor: ['Dell', 'LG', 'Samsung', 'BenQ', 'ASUS', 'ViewSonic'],
+  default: ['Dell', 'HP', 'Lenovo', 'ASUS', 'Samsung', 'Corsair'],
+}

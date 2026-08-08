@@ -1,0 +1,58 @@
+import { Testimonial } from '@/types'
+
+export const testimonials: Testimonial[] = [
+  {
+    id: 'test-1',
+    name: 'Rafiq Ahmed',
+    role: 'Freelance Web Developer',
+    company: 'Self-Employed',
+    content: 'I bought a pre-owned Dell Latitude from TechBD and it has been running perfectly for 8 months. Great condition, great price, and the warranty gave me peace of mind. Highly recommended for freelancers on a budget!',
+    avatar: '/images/avatars/avatar-1.jpg',
+    rating: 5,
+  },
+  {
+    id: 'test-2',
+    name: 'Fatima Rahman',
+    role: 'IT Manager',
+    company: 'Green Textiles Ltd.',
+    content: 'TechBD set up our complete CCTV system — 32 cameras across our factory. The installation was professional, and their team configured remote monitoring on all our phones. Excellent service and competitive pricing.',
+    avatar: '/images/avatars/avatar-2.jpg',
+    rating: 5,
+  },
+  {
+    id: 'test-3',
+    name: 'Arif Hassan',
+    role: 'Computer Science Student',
+    company: 'BUET',
+    content: 'Got my first gaming PC built by TechBD. They helped me choose the right parts within my budget and the build quality was amazing. Cable management was clean and the PC runs cool even in Dhaka summer!',
+    avatar: '/images/avatars/avatar-3.jpg',
+    rating: 5,
+  },
+  {
+    id: 'test-4',
+    name: 'Shahnaz Begum',
+    role: 'Managing Director',
+    company: 'Dhaka Pharma Corp.',
+    content: 'TechBD developed a custom inventory management system for our pharmaceutical distribution business. It has reduced our stock management time by 60% and eliminated manual data entry errors. Their team understood our industry well.',
+    avatar: '/images/avatars/avatar-4.jpg',
+    rating: 5,
+  },
+  {
+    id: 'test-5',
+    name: 'Kamal Uddin',
+    role: 'Office Administrator',
+    company: 'ABC Imports',
+    content: 'We purchased 15 desktops and a complete networking setup from TechBD for our new office. Everything was delivered on time, set up professionally, and their after-sales support has been excellent.',
+    avatar: '/images/avatars/avatar-5.jpg',
+    rating: 4,
+  },
+  {
+    id: 'test-6',
+    name: 'Nusrat Jahan',
+    role: 'Graphic Designer',
+    company: 'Creative Studio BD',
+    content: 'My iMac had a failing hard drive and TechBD upgraded it to an SSD. The difference is night and day — it boots in seconds now! They also backed up all my design files before the upgrade. Very professional.',
+    avatar: '/images/avatars/avatar-6.jpg',
+    rating: 5,
+  },
+]
